@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-11-28T12:27:48.276651+00:00",
+  "last_updated": "2026-11-29T12:42:48.987850+00:00",
   "totals": {
-    "jobs": 442257,
+    "jobs": 442597,
     "teams": 319,
     "products": 1,
-    "companies": 190,
+    "companies": 191,
     "revenue": 0,
-    "labor_hours": 919794560
+    "labor_hours": 920501760
   },
   "today": {
-    "jobs": 0,
+    "jobs": 340,
     "teams": 0,
     "products": 0,
-    "companies": 0,
+    "companies": 1,
     "revenue": 0,
-    "labor_hours": 0
+    "labor_hours": 707200
   },
   "daily_totals": {
     "2026-05-05": {
@@ -1032,10 +1032,38 @@
       "companies": 1,
       "revenue": 0,
       "labor_hours": 20800000
+    },
+    "2026-11-27": {
+      "jobs": 340,
+      "teams": 0,
+      "products": 0,
+      "companies": 1,
+      "revenue": 0,
+      "labor_hours": 707200
     }
   },
-  "events_count": 187,
+  "events_count": 188,
   "all_events": [
+    {
+      "id": "evt_20261127_001",
+      "event_date": "2026-11-27",
+      "headline": "Swiggy's Instamart lays off about 340 employees amid rising AI adoption",
+      "source_url": "https://aiproofme.ai/blog/ai-layoffs",
+      "source_name": "AIProofMe",
+      "excerpt": "Swiggy's Instamart is laying off about 340 employees. The report places the cuts amid rising AI adoption, and unnamed sources list generative AI among several factors.",
+      "causality": "contributing",
+      "confidence": 0.75,
+      "tolls": {
+        "jobs": 340,
+        "teams": null,
+        "companies": 1,
+        "labor_hours": 707200
+      },
+      "notes": "Layoffs attributed to multiple factors, including generative AI adoption.",
+      "collected_date": "2026-11-29",
+      "date": "2026-11-29",
+      "created_at": "2026-11-29T12:42:48.987926+00:00"
+    },
     {
       "id": "evt_20261126_001",
       "event_date": "2026-11-26",
@@ -3033,35 +3061,36 @@
       "collected_date": "2026-06-10",
       "date": "2026-06-10",
       "created_at": "2026-06-10T07:57:43.777706+00:00"
-    },
-    {
-      "id": "evt_20260602_003",
-      "event_date": "2026-06-02",
-      "headline": "Quizlet announces layoffs amid EdTech/AI sector pressures",
-      "source_url": "https://www.interviewpal.com/layoffs/quizlet",
-      "source_name": "InterviewPal / TrueUp",
-      "excerpt": "Quizlet, the popular online study application used by millions of students worldwide, announced layoffs on June 2, 2026, as part of a broader workforce reduction initiative.",
-      "causality": "contributing",
-      "confidence": 0.55,
-      "tolls": {
-        "jobs": 50,
-        "teams": 1,
-        "companies": 1,
-        "labor_hours": 104000
-      },
-      "notes": "Exact headcount not disclosed by company; EdTech sector facing pressure from generative AI tools (similar to Chegg). Estimate based on TrueUp listing; Glassdoor user mentioned ~50% cut including C-suite but unverified by official reporting",
-      "collected_date": "2026-06-07",
-      "date": "2026-06-07",
-      "created_at": "2026-06-07T07:45:34.578744+00:00"
     }
   ],
-  "summary": "No new verifiable AI displacement events found.",
-  "events": [],
+  "summary": "Two significant AI-related job displacement events were identified: SAP is reportedly considering cutting at least 10,000 jobs as part of an AI-driven restructuring, and Swiggy's Instamart is laying off approximately 340 employees amid rising AI adoption.",
+  "events": [
+    {
+      "id": "evt_20261127_001",
+      "event_date": "2026-11-27",
+      "headline": "Swiggy's Instamart lays off about 340 employees amid rising AI adoption",
+      "source_url": "https://aiproofme.ai/blog/ai-layoffs",
+      "source_name": "AIProofMe",
+      "excerpt": "Swiggy's Instamart is laying off about 340 employees. The report places the cuts amid rising AI adoption, and unnamed sources list generative AI among several factors.",
+      "causality": "contributing",
+      "confidence": 0.75,
+      "tolls": {
+        "jobs": 340,
+        "teams": null,
+        "companies": 1,
+        "labor_hours": 707200
+      },
+      "notes": "Layoffs attributed to multiple factors, including generative AI adoption.",
+      "collected_date": "2026-11-29",
+      "date": "2026-11-29",
+      "created_at": "2026-11-29T12:42:48.987926+00:00"
+    }
+  ],
   "health": {
     "last_anthropic_success": "2026-11-14",
-    "last_openai_success": "2026-11-28",
-    "last_nonzero_collection": "2026-11-27",
-    "consecutive_zero_days": 1,
-    "last_collection_date": "2026-11-28"
+    "last_openai_success": "2026-11-29",
+    "last_nonzero_collection": "2026-11-29",
+    "consecutive_zero_days": 0,
+    "last_collection_date": "2026-11-29"
   }
 }
