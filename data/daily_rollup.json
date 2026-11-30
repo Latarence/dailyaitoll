@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T12:42:48.987850+00:00",
+  "last_updated": "2026-11-30T14:37:17.481101+00:00",
   "totals": {
     "jobs": 442597,
     "teams": 319,
@@ -9,12 +9,12 @@
     "labor_hours": 920501760
   },
   "today": {
-    "jobs": 340,
+    "jobs": 0,
     "teams": 0,
     "products": 0,
-    "companies": 1,
+    "companies": 0,
     "revenue": 0,
-    "labor_hours": 707200
+    "labor_hours": 0
   },
   "daily_totals": {
     "2026-05-05": {
@@ -3063,34 +3063,13 @@
       "created_at": "2026-06-10T07:57:43.777706+00:00"
     }
   ],
-  "summary": "Two significant AI-related job displacement events were identified: SAP is reportedly considering cutting at least 10,000 jobs as part of an AI-driven restructuring, and Swiggy's Instamart is laying off approximately 340 employees amid rising AI adoption.",
-  "events": [
-    {
-      "id": "evt_20261127_001",
-      "event_date": "2026-11-27",
-      "headline": "Swiggy's Instamart lays off about 340 employees amid rising AI adoption",
-      "source_url": "https://aiproofme.ai/blog/ai-layoffs",
-      "source_name": "AIProofMe",
-      "excerpt": "Swiggy's Instamart is laying off about 340 employees. The report places the cuts amid rising AI adoption, and unnamed sources list generative AI among several factors.",
-      "causality": "contributing",
-      "confidence": 0.75,
-      "tolls": {
-        "jobs": 340,
-        "teams": null,
-        "companies": 1,
-        "labor_hours": 707200
-      },
-      "notes": "Layoffs attributed to multiple factors, including generative AI adoption.",
-      "collected_date": "2026-11-29",
-      "date": "2026-11-29",
-      "created_at": "2026-11-29T12:42:48.987926+00:00"
-    }
-  ],
+  "summary": "Cisco announced layoffs on November 29, 2026, citing AI-driven restructuring, though the exact number of affected employees was not disclosed.",
+  "events": [],
   "health": {
     "last_anthropic_success": "2026-11-14",
-    "last_openai_success": "2026-11-29",
+    "last_openai_success": "2026-11-30",
     "last_nonzero_collection": "2026-11-29",
-    "consecutive_zero_days": 0,
-    "last_collection_date": "2026-11-29"
+    "consecutive_zero_days": 1,
+    "last_collection_date": "2026-11-30"
   }
 }
