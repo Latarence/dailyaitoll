@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T14:37:17.481101+00:00",
+  "last_updated": "2026-12-01T21:59:27.724101+00:00",
   "totals": {
     "jobs": 442597,
     "teams": 319,
@@ -3063,13 +3063,13 @@
       "created_at": "2026-06-10T07:57:43.777706+00:00"
     }
   ],
-  "summary": "Cisco announced layoffs on November 29, 2026, citing AI-driven restructuring, though the exact number of affected employees was not disclosed.",
+  "summary": "No new verifiable AI displacement events found.",
   "events": [],
   "health": {
     "last_anthropic_success": "2026-11-14",
-    "last_openai_success": "2026-11-30",
+    "last_openai_success": "2026-12-01",
     "last_nonzero_collection": "2026-11-29",
-    "consecutive_zero_days": 1,
-    "last_collection_date": "2026-11-30"
+    "consecutive_zero_days": 2,
+    "last_collection_date": "2026-12-01"
   }
 }
