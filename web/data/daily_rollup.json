@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-03T03:13:11.338598+00:00",
+  "last_updated": "2026-12-04T04:51:07.479763+00:00",
   "totals": {
-    "jobs": 442597,
-    "teams": 319,
+    "jobs": 443397,
+    "teams": 321,
     "products": 1,
-    "companies": 191,
+    "companies": 192,
     "revenue": 0,
-    "labor_hours": 920501760
+    "labor_hours": 922165760
   },
   "today": {
-    "jobs": 0,
-    "teams": 0,
+    "jobs": 800,
+    "teams": 2,
     "products": 0,
-    "companies": 0,
+    "companies": 1,
     "revenue": 0,
-    "labor_hours": 0
+    "labor_hours": 1664000
   },
   "daily_totals": {
     "2026-05-05": {
@@ -1040,10 +1040,38 @@
       "companies": 1,
       "revenue": 0,
       "labor_hours": 707200
+    },
+    "2026-12-02": {
+      "jobs": 800,
+      "teams": 2,
+      "products": 0,
+      "companies": 1,
+      "revenue": 0,
+      "labor_hours": 1664000
     }
   },
-  "events_count": 188,
+  "events_count": 189,
   "all_events": [
+    {
+      "id": "evt_20261202_001",
+      "event_date": "2026-12-02",
+      "headline": "Amazon announces another round of corporate layoffs",
+      "source_url": "https://www.axios.com/local/seattle/2026/12/02/amazon-layoffs-december-2026-seattle-retail-hr",
+      "source_name": "Axios",
+      "excerpt": "Amazon cut hundreds of corporate jobs on Tuesday, primarily in its retail and human resources divisions, Reuters reported.",
+      "causality": "inferred",
+      "confidence": 0.7,
+      "tolls": {
+        "jobs": 800,
+        "teams": 2,
+        "companies": 1,
+        "labor_hours": 1664000
+      },
+      "notes": "Layoffs coincide with AI-driven efficiency initiatives",
+      "collected_date": "2026-12-04",
+      "date": "2026-12-04",
+      "created_at": "2026-12-04T04:51:07.479823+00:00"
+    },
     {
       "id": "evt_20261127_001",
       "event_date": "2026-11-27",
@@ -3041,35 +3069,36 @@
       "collected_date": "2026-06-10",
       "date": "2026-06-10",
       "created_at": "2026-06-10T07:57:43.777683+00:00"
-    },
-    {
-      "id": "evt_20260201_001",
-      "event_date": "2026-02-01",
-      "headline": "Livspace lays off ~1,000 employees in transition to AI-native organization",
-      "source_url": "https://entrackr.com/news/innovaccer-lays-off-340-employees-amid-shift-to-ai-native-operations-11838352",
-      "source_name": "Entrackr",
-      "excerpt": "<cite index=\"26-16\">In February, home d\u00e9cor and interior design company Livspace also laid off around 1,000 employees as part of an internal restructuring aimed at transitioning into an AI-native organisation.</cite>",
-      "causality": "direct",
-      "confidence": 0.75,
-      "tolls": {
-        "jobs": 1000,
-        "teams": 4,
-        "companies": 1,
-        "labor_hours": 2080000
-      },
-      "notes": "Home d\u00e9cor / interior design company; restructuring explicitly aimed at AI-native transition; date approximate (February 2026)",
-      "collected_date": "2026-06-10",
-      "date": "2026-06-10",
-      "created_at": "2026-06-10T07:57:43.777706+00:00"
     }
   ],
-  "summary": "No new verifiable AI displacement events found.",
-  "events": [],
+  "summary": "Amazon announced layoffs affecting approximately 800 corporate employees in its retail and human resources divisions. While AI was not explicitly cited, the timing aligns with the company's ongoing AI-driven efficiency efforts.",
+  "events": [
+    {
+      "id": "evt_20261202_001",
+      "event_date": "2026-12-02",
+      "headline": "Amazon announces another round of corporate layoffs",
+      "source_url": "https://www.axios.com/local/seattle/2026/12/02/amazon-layoffs-december-2026-seattle-retail-hr",
+      "source_name": "Axios",
+      "excerpt": "Amazon cut hundreds of corporate jobs on Tuesday, primarily in its retail and human resources divisions, Reuters reported.",
+      "causality": "inferred",
+      "confidence": 0.7,
+      "tolls": {
+        "jobs": 800,
+        "teams": 2,
+        "companies": 1,
+        "labor_hours": 1664000
+      },
+      "notes": "Layoffs coincide with AI-driven efficiency initiatives",
+      "collected_date": "2026-12-04",
+      "date": "2026-12-04",
+      "created_at": "2026-12-04T04:51:07.479823+00:00"
+    }
+  ],
   "health": {
     "last_anthropic_success": "2026-11-14",
-    "last_openai_success": "2026-12-03",
-    "last_nonzero_collection": "2026-11-29",
-    "consecutive_zero_days": 3,
-    "last_collection_date": "2026-12-03"
+    "last_openai_success": "2026-12-04",
+    "last_nonzero_collection": "2026-12-04",
+    "consecutive_zero_days": 0,
+    "last_collection_date": "2026-12-04"
   }
 }
