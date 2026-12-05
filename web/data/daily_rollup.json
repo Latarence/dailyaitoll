@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-04T04:51:07.479763+00:00",
+  "last_updated": "2026-12-05T12:41:52.723995+00:00",
   "totals": {
-    "jobs": 443397,
+    "jobs": 449397,
     "teams": 321,
     "products": 1,
-    "companies": 192,
+    "companies": 193,
     "revenue": 0,
-    "labor_hours": 922165760
+    "labor_hours": 934645760
   },
   "today": {
-    "jobs": 800,
-    "teams": 2,
+    "jobs": 6000,
+    "teams": 0,
     "products": 0,
     "companies": 1,
     "revenue": 0,
-    "labor_hours": 1664000
+    "labor_hours": 12480000
   },
   "daily_totals": {
     "2026-05-05": {
@@ -1048,10 +1048,38 @@
       "companies": 1,
       "revenue": 0,
       "labor_hours": 1664000
+    },
+    "2026-12-04": {
+      "jobs": 6000,
+      "teams": 0,
+      "products": 0,
+      "companies": 1,
+      "revenue": 0,
+      "labor_hours": 12480000
     }
   },
-  "events_count": 189,
+  "events_count": 190,
   "all_events": [
+    {
+      "id": "evt_20261204_001",
+      "event_date": "2026-12-04",
+      "headline": "ServiceNow CEO reports AI agents prevented 6,000 hires",
+      "source_url": "https://www.itpro.com/artificial-intelligence/agentic-ai/ai-let-servicenow-reduce-headcount-but-ceo-still-wants-a-kill-switch",
+      "source_name": "ITPro",
+      "excerpt": "ServiceNow CEO Bill McDermott stated that AI agents have allowed the company to keep headcount flat while revenue grew, avoiding an estimated 6,000 hires it otherwise would have made this year.",
+      "causality": "direct",
+      "confidence": 0.85,
+      "tolls": {
+        "jobs": 6000,
+        "teams": 0,
+        "companies": 1,
+        "labor_hours": 12480000
+      },
+      "notes": "AI deployment generating $1 billion in value",
+      "collected_date": "2026-12-05",
+      "date": "2026-12-05",
+      "created_at": "2026-12-05T12:41:52.724095+00:00"
+    },
     {
       "id": "evt_20261202_001",
       "event_date": "2026-12-02",
@@ -3049,56 +3077,36 @@
       "collected_date": "2026-06-11",
       "date": "2026-06-11",
       "created_at": "2026-06-11T08:25:27.751164+00:00"
-    },
-    {
-      "id": "evt_20260516_001",
-      "event_date": "2026-05-16",
-      "headline": "Innovaccer lays off 340 employees in pivot to 'AI-Native' model",
-      "source_url": "https://entrackr.com/news/innovaccer-lays-off-340-employees-amid-shift-to-ai-native-operations-11838352",
-      "source_name": "Entrackr",
-      "excerpt": "<cite index=\"26-1,26-2,26-3,26-4\">Innovaccer has carried out a fresh round of layoffs as part of its shift toward becoming an 'AI-native' organisation, according to an internal email from founder and CEO Abhinav Shashank. He said that AI systems had automated workflows that previously required large teams. The company later confirmed 340 employees globally were impacted.</cite>",
-      "causality": "direct",
-      "confidence": 0.9,
-      "tolls": {
-        "jobs": 340,
-        "teams": 2,
-        "companies": 1,
-        "labor_hours": 707200
-      },
-      "notes": "San Francisco-headquartered healthtech unicorn valued at $3.45B; cuts across India and US; CEO email titled 'Moving Forward as an AI-Native Company'; third major layoff round in four years",
-      "collected_date": "2026-06-10",
-      "date": "2026-06-10",
-      "created_at": "2026-06-10T07:57:43.777683+00:00"
     }
   ],
-  "summary": "Amazon announced layoffs affecting approximately 800 corporate employees in its retail and human resources divisions. While AI was not explicitly cited, the timing aligns with the company's ongoing AI-driven efficiency efforts.",
+  "summary": "ServiceNow's CEO reported that AI agents have enabled the company to avoid hiring 6,000 additional employees, maintaining a flat headcount while achieving revenue growth.",
   "events": [
     {
-      "id": "evt_20261202_001",
-      "event_date": "2026-12-02",
-      "headline": "Amazon announces another round of corporate layoffs",
-      "source_url": "https://www.axios.com/local/seattle/2026/12/02/amazon-layoffs-december-2026-seattle-retail-hr",
-      "source_name": "Axios",
-      "excerpt": "Amazon cut hundreds of corporate jobs on Tuesday, primarily in its retail and human resources divisions, Reuters reported.",
-      "causality": "inferred",
-      "confidence": 0.7,
+      "id": "evt_20261204_001",
+      "event_date": "2026-12-04",
+      "headline": "ServiceNow CEO reports AI agents prevented 6,000 hires",
+      "source_url": "https://www.itpro.com/artificial-intelligence/agentic-ai/ai-let-servicenow-reduce-headcount-but-ceo-still-wants-a-kill-switch",
+      "source_name": "ITPro",
+      "excerpt": "ServiceNow CEO Bill McDermott stated that AI agents have allowed the company to keep headcount flat while revenue grew, avoiding an estimated 6,000 hires it otherwise would have made this year.",
+      "causality": "direct",
+      "confidence": 0.85,
       "tolls": {
-        "jobs": 800,
-        "teams": 2,
+        "jobs": 6000,
+        "teams": 0,
         "companies": 1,
-        "labor_hours": 1664000
+        "labor_hours": 12480000
       },
-      "notes": "Layoffs coincide with AI-driven efficiency initiatives",
-      "collected_date": "2026-12-04",
-      "date": "2026-12-04",
-      "created_at": "2026-12-04T04:51:07.479823+00:00"
+      "notes": "AI deployment generating $1 billion in value",
+      "collected_date": "2026-12-05",
+      "date": "2026-12-05",
+      "created_at": "2026-12-05T12:41:52.724095+00:00"
     }
   ],
   "health": {
     "last_anthropic_success": "2026-11-14",
-    "last_openai_success": "2026-12-04",
-    "last_nonzero_collection": "2026-12-04",
+    "last_openai_success": "2026-12-05",
+    "last_nonzero_collection": "2026-12-05",
     "consecutive_zero_days": 0,
-    "last_collection_date": "2026-12-04"
+    "last_collection_date": "2026-12-05"
   }
 }
